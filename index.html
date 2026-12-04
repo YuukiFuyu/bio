@@ -1,15 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yuuki Fuyu</title>
 
     <style>
@@ -186,13 +181,10 @@
             position: absolute;
             left: 50%;
             top: 50%;
-
             width: clamp(56px, 20%, 110px);
             aspect-ratio: 1;
-
             opacity: 0;
             pointer-events: none;
-
             transform: translate(-50%, -50%) scale(0);
 
             filter: drop-shadow(
@@ -211,7 +203,6 @@
         }
 
         @keyframes heartPop {
-
             0% {
                 transform: translate(-50%, -50%) scale(0);
                 opacity: 0;
@@ -231,7 +222,6 @@
                 transform: translate(-50%, -50%) scale(1.35);
                 opacity: 0;
             }
-
         }
 
         /* =========================
@@ -300,10 +290,8 @@
         .post-action svg,
         .like-button svg,
         .bookmark-icon svg {
-
             width: 25px;
             height: 25px;
-
             fill: none;
             stroke: currentColor;
             stroke-width: 2;
@@ -381,15 +369,14 @@
                 width: 100%;
             }
 
-
             /* MOBILE POST */
 
             .post {
                 width: fit-content;
-                max-width: 90%;
+                max-width: calc(90% + 10px);
                 top: 0;
-                margin: 0px auto 0;
-                transform: translateX(18px);
+                margin: 0 auto;
+                transform: none;
                 order: 1;
             }
 
@@ -443,8 +430,6 @@
                 width: 23px;
                 height: 23px;
             }
-
-
 
             /* MOBILE SOCIAL LINKS */
 
@@ -520,33 +505,13 @@
 
             <h2>Social Links</h2>
 
-            <a href="https://discord.gg/YkSz6Re8u5">
-                Discord
-            </a>
-
-            <a href="https://youtube.com/@yuuki._fuyu">
-                YouTube
-            </a>
-
-            <a href="https://www.tiktok.com/@yuuki._fuyu">
-                TikTok
-            </a>
-
-            <a href="https://www.instagram.com/yuufu_art.ig">
-                Instagram
-            </a>
-
-            <a href="https://x.com/YuuFu_X">
-                X
-            </a>
-
-            <a href="https://github.com/YuukiFuyu">
-                Github
-            </a>
-
-            <a href="https://ezdn.app/yuukifuyu">
-                Donate 💵
-            </a>
+            <a href="https://discord.gg/YkSz6Re8u5">Discord</a>
+            <a href="https://youtube.com/@yuuki._fuyu">YouTube</a>
+            <a href="https://www.tiktok.com/@yuuki._fuyu">TikTok</a>
+            <a href="https://www.instagram.com/yuufu_art.ig">Instagram</a>
+            <a href="https://x.com/YuuFu_X">X</a>
+            <a href="https://github.com/YuukiFuyu">Github</a>
+            <a href="https://ezdn.app/yuukifuyu">Donate 💵</a>
 
         </section>
 
@@ -556,10 +521,7 @@
 
             <!-- POST IMAGE -->
 
-            <div
-                class="post-image"
-                id="postImage"
-            >
+            <div class="post-image" id="postImage">
 
                 <img
                     src="IMG_20261004_130208.png"
@@ -571,7 +533,6 @@
                 <span class="heart-pop">
 
                     <svg viewBox="0 0 24 24">
-
                         <path
                             d="
                                 M12 21.35
@@ -586,7 +547,6 @@
                             "
                             fill="#ff3040"
                         ></path>
-
                     </svg>
 
                 </span>
@@ -609,7 +569,6 @@
                     >
 
                         <svg viewBox="0 0 24 24">
-
                             <path
                                 d="
                                     M20.8 8.6
@@ -622,20 +581,14 @@
                                     Z
                                 "
                             ></path>
-
                         </svg>
 
                     </button>
 
                     <!-- COMMENT -->
 
-                    <span
-                        class="post-action"
-                        aria-hidden="true"
-                    >
-
+                    <span class="post-action" aria-hidden="true">
                         <svg viewBox="0 0 24 24">
-
                             <path
                                 d="
                                     M20 11.5
@@ -649,56 +602,35 @@
                                     Z
                                 "
                             ></path>
-
                         </svg>
-
                     </span>
 
                     <!-- REPOST -->
 
-                    <span
-                        class="post-action"
-                        aria-hidden="true"
-                    >
-
+                    <span class="post-action" aria-hidden="true">
                         <svg viewBox="0 0 24 24">
-
                             <path d="M17 4 L21 8 L17 12"></path>
                             <path d="M3 8 H21"></path>
                             <path d="M7 20 L3 16 L7 12"></path>
                             <path d="M3 16 H21"></path>
-
                         </svg>
-
                     </span>
 
                     <!-- SHARE -->
 
-                    <span
-                        class="post-action"
-                        aria-hidden="true"
-                    >
-
+                    <span class="post-action" aria-hidden="true">
                         <svg viewBox="0 0 24 24">
-
                             <path d="M20 4 L10 14"></path>
                             <path d="M20 4 L14 20 L10 14 L4 10 Z"></path>
-
                         </svg>
-
                     </span>
 
                 </div>
 
                 <!-- BOOKMARK -->
 
-                <span
-                    class="bookmark-icon"
-                    aria-hidden="true"
-                >
-
+                <span class="bookmark-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
-
                         <path
                             d="
                                 M6 4
@@ -711,9 +643,7 @@
                                 Z
                             "
                         ></path>
-
                     </svg>
-
                 </span>
 
             </div>
@@ -765,9 +695,7 @@
         likeButton.addEventListener(
             "click",
             () => {
-
                 toggleLike();
-
             }
         );
 
@@ -778,9 +706,7 @@
             () => {
 
                 if (!liked) {
-
                     toggleLike();
-
                 }
 
                 /* RESTART HEART ANIMATION */
@@ -797,5 +723,4 @@
     </script>
 
 </body>
-
 </html>
